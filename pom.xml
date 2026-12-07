@@ -5,10 +5,10 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>dev.baltop</groupId>
-    <artifactId>d3faultbaltop</artifactId>
+    <artifactId>d3faultBALTOP</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
-    <name>d3faultBaltop</name>
+    <name>d3faultBALTOP</name>
     <description>Lightweight Vault economy balance and leaderboard with Dialog/Chest GUI</description>
 
     <properties>
@@ -71,7 +71,7 @@
     </dependencies>
 
     <build>
-        <finalName>d3faultBaltop-${project.version}</finalName>
+        <finalName>d3faultBALTOP-${project.version}</finalName>
         <resources>
             <resource>
                 <directory>src/main/resources</directory>
