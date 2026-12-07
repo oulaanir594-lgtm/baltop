@@ -1,7 +1,9 @@
-name: d3faultBaltop
+name: d3faultBALTOP
 version: '${project.version}'
 main: dev.baltop.BaltopPlugin
 api-version: '1.21'
+author: d3fault
+authors: [d3fault]
 description: Economy balance and leaderboard with Dialog and Chest GUI
 softdepend: [Vault, ViaVersion, floodgate]
 
